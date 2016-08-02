@@ -10,4 +10,5 @@ You can find all the details of the festival with this app. It has the schedule 
 Ookini!!
 
 # About the App
+![App Logo](https://raw.githubusercontent.com/shigmas/SFOsaka/master/OSAKA_SF_LOGO.png)
 The app runs on Android and iOS, and are the same code, so bugs should be filed together. Feature requests, enhancements and known bugs are on the [issues](https://github.com/shigmas/SFOsaka/issues) page of this github. New issues should be added there.
