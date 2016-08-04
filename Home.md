@@ -11,3 +11,6 @@ Ookini!!
 
 # About the App
 The app runs on Android and iOS, and are the same code, so bugs should be filed together. Feature requests, enhancements and known bugs are on the [issues](https://github.com/shigmas/SFOsaka/issues) page of this github. New issues should be added there.
+
+## Version 1.1
+Some improvement on the Phrasebook UI, especially the Add. Fixed a bug when retrieving data. On some occasions, it wasn't reading all the data, resulting in incomplete JSON data, which was ignored.
