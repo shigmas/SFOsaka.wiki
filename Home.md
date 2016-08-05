@@ -14,3 +14,6 @@ The app runs on Android and iOS, and are the same code, so bugs should be filed 
 
 ## Version 1.1
 Some improvement on the Phrasebook UI, especially the Add. Fixed a bug when retrieving data. On some occasions, it wasn't reading all the data, resulting in incomplete JSON data, which was ignored.
+
+## Version 1.2
+More feedback on the Phrasebook UI. Added the festival date. Increased starting zoom level on the Partners Map.
