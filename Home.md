@@ -17,3 +17,6 @@ Some improvement on the Phrasebook UI, especially the Add. Fixed a bug when retr
 
 ## Version 1.2
 More feedback on the Phrasebook UI, and few options so it's easier to understand. Added the festival date. Increased starting zoom level on the Partners Map. Bug fix from 1.1 where we search by romaji and got dupes.
+
+## Version 1.3
+Changed the Partners map to be the "Taste of Osaka" map. Sister City Info is now a list of the other partners.
