@@ -20,3 +20,6 @@ More feedback on the Phrasebook UI, and few options so it's easier to understand
 
 ## Version 1.3
 Changed the Partners map to be the "Taste of Osaka" map. Sister City Info is now a list of the other partners.
+
+## Version 1.4
+Improved the "Taste of Osaka" map. Various bug fixes.
